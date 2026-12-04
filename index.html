@@ -24,7 +24,7 @@ Contato sobre privacidade (e encarregado, se houver): <strong>labsgdm@gmail.com<
 <p>a faixa de idade. Você digita a idade uma vez, o app guarda <strong>apenas a faixa</strong> (menor de 13, de 13 a 17, ou 18 ou mais) e <strong>não guarda a idade nem a data de nascimento</strong>;</p>
 </li>
 <li>
-<p>as frases que você denunciou (id e motivo).</p>
+<p>a lista local das frases que você denunciou (id e motivo).</p>
 </li>
 </ul>
 <p>Se você usa o backup automático do Android, o próprio sistema pode copiar esses dados para a sua conta Google, conforme as configurações do seu aparelho.</p>
@@ -36,11 +36,16 @@ Contato sobre privacidade (e encarregado, se houver): <strong>labsgdm@gmail.com<
 <p>apelido, avatar, XP e faixa de idade (adolescente ou adulto);</p>
 </li>
 <li>
+<p>um código aleatório criado no app (entra no backup do Google, se estiver ligado), usado só para você não aparecer duas vezes no ranking se reinstalar o app;</p>
+</li>
+<li>
 <p>um identificador anônimo criado pelo Firebase Authentication (login anônimo, sem e-mail, sem senha e sem conta).</p>
 </li>
 </ul>
 <p><strong>Para quê:</strong> mostrar o ranking e a sua posição, e impedir fraudes. <strong>Base legal (LGPD):</strong> seu consentimento. <strong>Onde:</strong> banco Firestore do Google, na região de São Paulo (southamerica-east1). Não pedimos nome real, e-mail, telefone, localização nem data de nascimento.
 <strong>Por quanto tempo:</strong> até você apagar (item 7).</p>
+<h3>3.1.1 Denúncia de frase (só frases do Tatoeba; exige aceitar o uso online)</h3>
+<p>Quando você denuncia uma frase do Tatoeba, o app envia ao nosso Firestore <strong>apenas o motivo, o id da frase, o baralho, o texto da frase e a tradução, a versão do app e a data</strong>. Não enviamos seu apelido, XP, código aleatório nem qualquer dado pessoal. <strong>Para quê:</strong> corrigir ou remover frases impróprias ou erradas. <strong>Base legal:</strong> consentimento e legítimo interesse em manter o conteúdo adequado. Cartões criados por você nunca são enviados. Sem aceitar o uso online, nada é enviado (o app oferece abrir seu e-mail para você mandar a denúncia, se quiser).</p>
 <h3>3.2 Busca de frases no Tatoeba (desligada por padrão; só funciona se você ligar)</h3>
 <p>Na tela Buscar, existe a opção "Buscar também online no tatoeba.org", que <strong>vem desligada</strong> e só funciona se você ligar o interruptor. Quando ligada, <strong>a palavra que você digita é enviada ao Tatoeba</strong> para buscar mais frases. Nada além disso é enviado pelo app, mas o Tatoeba recebe, como qualquer site, o endereço IP da sua conexão. Veja a política do Tatoeba em tatoeba.org. Desligada (padrão), nenhuma palavra sai do aparelho.</p>
 <h3>3.3 Verificação de que o app é autêntico</h3>
