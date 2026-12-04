@@ -6,7 +6,7 @@ main{max-width:720px;margin:0 auto;padding:24px 16px 64px}
 h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.2rem;margin-top:2rem;border-top:1px solid var(--line);padding-top:1.2rem}
 h3{font-size:1.05rem}a{color:var(--ac)}.lang{color:var(--mut);font-size:.9rem}
 </style></head><body><main><p class="lang"><a href="en.html">English version</a></p><h1>Política de Privacidade do FraseCards</h1>
-<p><strong>Versão 1 · Atualizada em: 1 de dezembro de 2026</strong></p>
+<p><strong>Versão 2 · Atualizada em: 4 de dezembro de 2026</strong></p>
 <h2>1. Quem somos</h2>
 <p>O FraseCards é um aplicativo para estudar idiomas com cartões de lacuna.
 Responsável pelo tratamento dos dados (controlador): <strong>GDM Labs, nome fantasia de Guilherme Dieguez Mesquita</strong>.
@@ -50,10 +50,13 @@ Contato sobre privacidade (e encarregado, se houver): <strong>labsgdm@gmail.com<
 <p>Na tela Buscar, existe a opção "Buscar também online no tatoeba.org", que <strong>vem desligada</strong> e só funciona se você ligar o interruptor. Quando ligada, <strong>a palavra que você digita é enviada ao Tatoeba</strong> para buscar mais frases. Nada além disso é enviado pelo app, mas o Tatoeba recebe, como qualquer site, o endereço IP da sua conexão. Veja a política do Tatoeba em tatoeba.org. Desligada (padrão), nenhuma palavra sai do aparelho.</p>
 <h3>3.3 Verificação de que o app é autêntico</h3>
 <p>Para impedir cópias adulteradas, o app usa o Firebase App Check com o Google Play Integrity. O Google recebe informações técnicas do aparelho e do app para essa verificação, sob a política do Google.</p>
+<h3>3.4 Microfone e reconhecimento de voz (Shadowing; só se você usar)</h3>
+<p>O modo Shadowing pede a permissão de <strong>microfone</strong> do Android, somente quando você toca em gravar. O app <strong>não grava nem guarda áudio</strong>: ele só recebe do Android o texto que foi entendido, compara com a frase e mostra o resultado na tela. O texto reconhecido <strong>não é enviado aos nossos servidores</strong> e não é guardado.</p>
+<p>O reconhecimento é feito pelo serviço de voz do próprio Android. Ele pode funcionar no aparelho ou, em alguns aparelhos, pelo serviço de reconhecimento de voz do Google, que pode enviar o áudio ao Google para transcrever, sob a política do Google. Nesse caso o app <strong>pede o seu aceite antes</strong> de usar o microfone. Se você não aceitar ou negar a permissão, o resto do app continua funcionando normalmente. Você pode revogar a permissão a qualquer momento nas configurações do Android.</p>
 <h2>4. Menores de idade</h2>
 <ul>
 <li>
-<p><strong>Menos de 13 anos:</strong> o ranking não está disponível e <strong>nada é enviado</strong> ao servidor.</p>
+<p><strong>Menos de 13 anos:</strong> o ranking não está disponível, <strong>nada é enviado</strong> ao servidor e o Shadowing (microfone) fica bloqueado.</p>
 </li>
 <li>
 <p><strong>De 13 a 17 anos:</strong> o ranking só abre com <strong>autorização de um responsável</strong> e usa um <strong>apelido automático</strong> (não há campo de texto livre).</p>
@@ -64,7 +67,7 @@ Menores também veem apenas frases já filtradas na busca.</p>
 </li>
 </ul>
 <h2>5. O que não fazemos</h2>
-<p>Não temos anúncios. Não há compras dentro do app nem cobrança: o FraseCards é totalmente gratuito. Não vendemos nem compartilhamos dados para publicidade. O app não usa localização, contatos, câmera, microfone nem arquivos seus.</p>
+<p>Não temos anúncios. Não há compras dentro do app nem cobrança: o FraseCards é totalmente gratuito. Não vendemos nem compartilhamos dados para publicidade. O app não usa localização, contatos, câmera nem arquivos seus. O microfone é usado apenas no Shadowing, como descrito no item 3.4, e nunca em segundo plano.</p>
 <h2>6. Serviços de terceiros</h2>
 <ul>
 <li>
@@ -75,6 +78,9 @@ Menores também veem apenas frases já filtradas na busca.</p>
 </li>
 <li>
 <p><strong>Voz do Android:</strong> a pronúncia usa o sintetizador de voz instalado no seu aparelho. O FraseCards não envia texto para nenhum serviço de voz próprio.</p>
+</li>
+<li>
+<p><strong>Reconhecimento de voz do Android / Google:</strong> usado no Shadowing, conforme o item 3.4.</p>
 </li>
 </ul>
 <h2>7. Seus direitos (LGPD, art. 18) e como exercê-los</h2>
